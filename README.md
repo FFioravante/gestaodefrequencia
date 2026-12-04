@@ -32,3 +32,12 @@ publicar como está em qualquer hospedagem de site estático (Netlify, GitHub Pa
 Todo o processamento acontece no navegador do usuário. Nenhum dado de aluno é
 enviado a servidores externos — os PDFs são lidos localmente e os dados ficam
 salvos apenas no armazenamento local do navegador (localStorage).
+
+
+## Contribuindo
+
+Ideias e melhorias são bem-vindas, principalmente de outros instrutores que trabalham com relatórios de frequência. Abra uma issue ou envie um pull request. Nunca anexe PDFs reais de alunos em issues ou PRs.
+
+## Licença
+
+MIT (arquivo LICENSE): uso e adaptação livres, mantendo o aviso de autoria.
